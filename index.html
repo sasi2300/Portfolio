@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Kondragunta Sasank</title>
+  <meta name="description" content="Portfolio of Kondragunta Sasank — Electronics and Communication Engineer specializing in Embedded Systems, IoT, and Web Development." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="blobs" aria-hidden>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark">S</div>
+        <div>
+          <div style="font-weight:700">Kondragunta Sasank</div>
+          <div class="muted" style="font-size:13px">ECE • Embedded Systems • Creative Developer</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="intro">
+          <h1 class="reveal">Hi, I'm Kondragunta Sasank — I build intelligent embedded & web systems</h1>
+          <p class="lead reveal">Passionate ECE student at Amrita Vishwa Vidyapeetham specializing in hardware design, IoT, and signal processing. I love building efficient hardware–software solutions and interactive web interfaces.</p>
+
+          <div style="margin-bottom:14px">
+            <span class="typed" id="typed">Embedded Systems</span><span class="cursor" aria-hidden></span>
+          </div>
+
+          <div class="cta reveal">
+            <a class="btn" href="#projects">See projects</a>
+            <a class="ghost" href="#contact">Contact me</a>
+          </div>
+
+          <div style="margin-top:18px" class="reveal muted">
+            <strong>Location</strong> — Andhra Pradesh, India · <strong>Available</strong> for internships & freelance
+          </div>
+        </div>
+
+        <aside class="card">
+          <div class="avatar"><img src="sas.jpg"></div>
+          <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Electronics & Communication Engineer</div>
+              <div class="muted" style="font-size:13px">Final Year Student</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:18px;font-weight:800">5+</div>
+              <div class="muted" style="font-size:13px">projects</div>
+            </div>
+          </div>
+
+          <div class="tags">
+            <div class="chip">Verilog</div>
+            <div class="chip">Embedded C</div>
+            <div class="chip">IoT</div>
+            <div class="chip">HTML</div>
+            <div class="chip">JavaScript</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <div class="pill">Filtered: All</div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="card">
+          <h3>Get in touch</h3>
+          <p class="muted">Have a project, idea, or collaboration in mind? Let’s connect!</p>
+          <form id="contactForm" onsubmit="return false;">
+            <input id="name" placeholder="Your name /Mine is sasank" />
+            <input id="email" placeholder="Email /sasankkondragunta4@gmail.com" />
+            <textarea id="msg" placeholder="Message /It nice to see you again" rows="4"></textarea>
+            <button class="send" id="sendBtn">Send message</button>
+            <div id="sendStatus" class="muted" style="font-size:13px;margin-top:8px"></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Quick links</h3>
+          <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px">
+            <a class="ghost" href="SASANK_RESUME.pdf" download>Download Resume</a>
+            <a class="ghost" href="https://github.com/sasi2300" target="_blank">GitHub</a>
+            <a class="ghost" href="https://www.linkedin.com/in/sasank-kondragunta-2637b027a/" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        Built with plain HTML, CSS and JavaScript — © <span id="year"></span> Kondragunta Sasank
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
